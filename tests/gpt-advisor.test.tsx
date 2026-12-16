@@ -54,7 +54,7 @@ test('renders the transcript, forwards the system prompt and masks secrets', ON,
   expect(ran.result).toBe('Check the tests first.')
 
   const call = spawned[0]
-  expect(call?.argv).toContain('gpt-6.2-astra')
+  expect(call?.argv).toContain('gpt-6.3-astra')
   expect(call?.argv).toContain('model_reasoning_effort=max')
   const prompt = call?.input ?? ''
   expect(prompt).toContain('You are the advisor to an AI coding agent')
@@ -132,7 +132,7 @@ test('the command shows the values and sets them through /config', async ($, on)
   const shown = await $.command.run({ command: 'gpt-advisor', args: '', ...RUN })
   expect(shown.text).toContain('Enabled: false')
   expect(shown.text).toContain('Mode: alongside')
-  expect(shown.text).toContain('Model: gpt-6.2-astra')
+  expect(shown.text).toContain('Model: gpt-6.3-astra')
 
   const setModel = await $.command.run({ command: 'gpt-advisor', args: 'model gpt-6.2-sol', ...RUN })
   expect(setModel.text).toContain('Model: gpt-6.2-sol')

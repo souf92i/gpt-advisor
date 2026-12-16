@@ -1,6 +1,6 @@
 {
   "name": "gpt-advisor",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "An advisor tool backed by OpenAI GPT through the Codex CLI.",
   "author": {
     "name": "souf92i"
@@ -27,9 +27,9 @@
       "type": "string",
       "title": "GPT advisor model",
       "description": "The OpenAI model the gpt_advisor tool asks (effort max).",
-      "default": "gpt-6.2-astra",
+      "default": "gpt-6.3-astra",
       "options": [
-        "gpt-6.2-astra",
+        "gpt-6.3-astra",
         "gpt-6.1-terra",
         "gpt-6.2-sol"
       ]
